@@ -1,6 +1,6 @@
 [Default Applications]
-inode/directory=org.gnome.Nautilus.desktop
-x-scheme-handler/file=org.gnome.Nautilus.desktop
+inode/directory=folio.desktop
+x-scheme-handler/file=folio.desktop
 
 text/plain=dev.zed.Zed.desktop
 text/markdown=dev.zed.Zed.desktop

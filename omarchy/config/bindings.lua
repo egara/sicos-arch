@@ -51,8 +51,8 @@ o.bind("SUPER + P", "Firefox (Ventana Privada)", "uwsm app -- firefox --private-
 hl.unbind("SUPER + Q")
 o.bind("SUPER + Q", "Cerrar Ventana", hl.dsp.window.close())
 
--- Gestor de Archivos Gráfico (Nautilus)
-o.bind("SUPER + E", "Explorador de Archivos (Nautilus)", "uwsm app -- nautilus")
+-- Gestor de Archivos Gráfico (Folio)
+o.bind("SUPER + E", "Explorador de Archivos (Folio)", { omarchy = "files" })
 
 -- Alternar Ventana Flotante (SUPER + F)
 -- En Omarchy SUPER+F viene asignado a Fullscreen, lo desvinculamos primero:
