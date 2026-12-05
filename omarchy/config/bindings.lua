@@ -67,8 +67,11 @@ o.bind("SUPER + G", "Gemini AI", "uwsm app -- google-chrome-stable --app='https:
 -- Lazyssh en Kitty (SUPER + C)
 o.bind("SUPER + C", "Lazyssh", "uwsm app -- kitty --override term=xterm-256color -e lazyssh")
 
--- Menú / Lanzador de aplicaciones (SUPER / Walker o Menú de Omarchy)
-hl.bind("SUPER + SUPER_L", hl.dsp.exec_cmd("walker || omarchy-menu toggle"), { description = "Lanzador de Aplicaciones" })
+-- Menú / Lanzador de aplicaciones (Super solo)
+-- Se dispara al SOLTAR Super y solo si no se usó en una combinación
+-- (Hyprland 0.57: un bind de SUPER_L sin release se ejecuta al pulsar y
+--  abre el menú antes de que llegue la segunda tecla).
+o.bind("SUPER_L", "Lanzador de Aplicaciones", { menu = "root" }, { release = true })
 
 -- ==========================================
 -- 2. MANEJO DE VENTANAS Y PANTALLA COMPLETA
