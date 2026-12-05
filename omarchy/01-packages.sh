@@ -44,29 +44,27 @@ SICOS_PKGS=(
     # Terminal y Editores
     kitty
     zed
-    
+
     # Navegadores
     firefox
     google-chrome
-    
+
     # Gestor de archivos y utilidades
     yazi
     unar
-    flea-bin
-    
+
     # Multimedia
     qmmp
     vlc
     papers
-    feh
-    
+
     # Capturas y herramientas Wayland
     hyprshot
     satty
     pamixer
     brightnessctl
     playerctl
-    
+
     # Productividad / Herramientas
     keepassxc
     lazyssh-bin
@@ -83,7 +81,7 @@ SICOS_PKGS=(
     kubie
     kubecolor
     k9s
-    
+
     # Asistentes IA
     opencode2-bin
     antigravity-cli
